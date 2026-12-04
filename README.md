@@ -49,7 +49,7 @@ nuScenes 원본을 올리면 원하는 주행 장면을 자연어로 찾고, 선
 
 [인덱싱 실험 기록](https://github.com/DriveScene2Label-Team/DriveScene2Label/blob/d26c246a7e718cc17173e0e0d6696ad9a9f41e15/docs/optimization-results-2026-11-18.md#L66-L79) · [검색 SQL과 캐시 변경](https://github.com/DriveScene2Label-Team/DriveScene2Label/commit/725c7e3903f87d9c161da81fed92ad1061d29b53) · [검색 API 측정 조건](https://github.com/DriveScene2Label-Team/DriveScene2Label/blob/d26c246a7e718cc17173e0e0d6696ad9a9f41e15/docs/optimization-resume-2026-11-18.md#L84-L93)
 
-## 개인 프로젝트와 교육
+##프로젝트와 교육
 
 ### Refine AI
 
